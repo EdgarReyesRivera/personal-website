@@ -2,15 +2,13 @@
 title: 'Elements of Robotics'
 # TODO: Replace with a one-sentence summary in your own words (shown on cards and used for SEO).
 description: 'TODO: What this course was about, in one sentence.'
-# TODO: Set the real course code.
-# courseCode: 'ECE XXX'
+courseCode: 'ECE 314'
 department: 'Computer Engineering'
-# TODO: Set the term you took it.
-# term: 'Fall 20XX'
+term: 'Spring 2026'
 # TODO: Adjust to the tools/languages the course actually used.
 # tags: ['Arduino', 'C', 'Python']
 # projects: []
-order: 5
+order: 6
 # Flip to true once the write-up below is finished and the section is live.
 published: false
 ---

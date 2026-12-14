@@ -4,7 +4,7 @@ description: 'Senior design research adapting 3D Gaussian Splatting from cameras
 status: 'In-Progress'
 tags: ['3D Gaussian Splatting', '3D Reconstruction', 'Radar', 'CUDA', 'C++', 'Python', 'PyTorch', 'GPU Computing', 'HPC', 'Slurm', 'Linux', 'Computer Vision']
 heroImage: '../../assets/project_images/radar-gaussian-splatting/astronaut-truth-vs-reconstruction.png'
-featured: false
+featured: true
 ---
 
 ## Overview

@@ -1,16 +1,15 @@
 ---
-title: 'Systems I & II'
+title: 'Web Application Programming'
 # TODO: Replace with a one-sentence summary in your own words (shown on cards and used for SEO).
 description: 'TODO: What this course was about, in one sentence.'
-# TODO: Set the real course codes.
-# courseCode: 'CSE XXX/XXX'
+courseCode: 'CSE 383'
 department: 'Computer Science'
-# TODO: Set the terms you took them.
-# term: 'Fall 20XX – Spring 20XX'
-# TODO: Adjust to the tools/languages the courses actually used.
-tags: ['C', 'Linux', 'Multi-threading']
+term: 'Fall 2026'
+# TODO: Adjust to the tools/languages the course actually used.
+tags: ['HTML/CSS', 'JavaScript', 'PHP', 'Linux', 'Redis', 'MariaDB', 'SQL', 'Web Development']
+# TODO: Uncomment with related project ids if any portfolio project ties to this course.
 # projects: []
-order: 4
+order: 7
 # Flip to true once the write-up below is finished and the section is live.
 published: false
 ---

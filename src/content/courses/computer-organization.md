@@ -2,16 +2,14 @@
 title: 'Computer Organization'
 # TODO: Replace with a one-sentence summary in your own words (shown on cards and used for SEO).
 description: 'TODO: What this course was about, in one sentence.'
-# TODO: Set the real course code.
-# courseCode: 'ECE XXX'
+courseCode: 'ECE 289'
 department: 'Computer Engineering'
-# TODO: Set the term you took it.
-# term: 'Fall 20XX'
+term: 'Spring 2025'
 # TODO: Adjust to the tools/languages the course actually used.
 tags: ['Verilog', 'RISC-V', 'MIPS Assembly', 'Digital Circuit Design']
 # TODO: Uncomment — the TinyRISC-V write-up says it was this course's final project.
 # projects: ['tinyrv1-processor']
-order: 2
+order: 3
 # Flip to true once the write-up below is finished and the section is live.
 published: false
 ---

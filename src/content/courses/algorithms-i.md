@@ -2,15 +2,13 @@
 title: 'Algorithms I'
 # TODO: Replace with a one-sentence summary in your own words (shown on cards and used for SEO).
 description: 'TODO: What this course was about, in one sentence.'
-# TODO: Set the real course code.
-# courseCode: 'CSE XXX'
+courseCode: 'CSE 374'
 department: 'Computer Science'
-# TODO: Set the term you took it.
-# term: 'Fall 20XX'
+term: 'Fall 2024'
 # TODO: Add skill tags if the course used languages worth surfacing.
 # tags: []
 # projects: []
-order: 2
+order: 5
 # Flip to true once the write-up below is finished and the section is live.
 published: false
 ---

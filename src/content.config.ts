@@ -107,6 +107,9 @@ const courses = defineCollection({
 		// Only published courses get pages and skill-dropdown links;
 		// scaffolds stay false until the write-up is done.
 		published: z.boolean().default(false),
+		// false = leave out of the skills-page "Relevant Coursework" list (for
+		// generic names like Senior Design); the course page is unaffected.
+		listOnSkills: z.boolean().default(true),
 	}),
 });
 

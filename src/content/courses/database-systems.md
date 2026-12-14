@@ -2,15 +2,13 @@
 title: 'Database Systems'
 # TODO: Replace with a one-sentence summary in your own words (shown on cards and used for SEO).
 description: 'TODO: What this course was about, in one sentence.'
-# TODO: Set the real course code.
-# courseCode: 'CSE XXX'
+courseCode: 'CSE 385'
 department: 'Computer Science'
-# TODO: Set the term you took it.
-# term: 'Fall 20XX'
+term: 'Fall 2025'
 # TODO: Adjust to the tools/languages the course actually used.
-tags: ['SQL']
+tags: ['SQL', 'MySQL']
 # projects: []
-order: 5
+order: 8
 # Flip to true once the write-up below is finished and the section is live.
 published: false
 ---

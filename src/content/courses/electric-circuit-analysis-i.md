@@ -2,15 +2,13 @@
 title: 'Electric Circuit Analysis I'
 # TODO: Replace with a one-sentence summary in your own words (shown on cards and used for SEO).
 description: 'TODO: What this course was about, in one sentence.'
-# TODO: Set the real course code.
-# courseCode: 'ECE XXX'
+courseCode: 'ECE 205'
 department: 'Computer Engineering'
-# TODO: Set the term you took it.
-# term: 'Fall 20XX'
+term: 'Fall 2025'
 # TODO: Add skill tags if the course used tools worth surfacing (e.g. 'Matlab').
 # tags: ['Matlab']
 # projects: []
-order: 4
+order: 1
 # Flip to true once the write-up below is finished and the section is live.
 published: false
 ---

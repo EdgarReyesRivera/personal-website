@@ -4,7 +4,7 @@ description: 'A Python research system with an anti-lookahead backtest engine an
 status: 'Completed'
 pubDate: 2026-07-07
 tags: ['Python', 'pandas', 'SQLite', 'Statistics', 'Quantitative Research', 'Data Pipelines']
-featured: true
+featured: false
 ---
 
 ## Overview

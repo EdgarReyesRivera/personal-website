@@ -2,15 +2,13 @@
 title: 'Object-Oriented Programming'
 # TODO: Replace with a one-sentence summary in your own words (shown on cards and used for SEO).
 description: 'TODO: What this course was about, in one sentence.'
-# TODO: Set the real course code.
-# courseCode: 'CSE XXX'
+courseCode: 'CSE 271'
 department: 'Computer Science'
-# TODO: Set the term you took it.
-# term: 'Fall 20XX'
+term: 'Spring 2024'
 # TODO: Adjust to the language the course actually used.
 tags: ['Java']
 # projects: []
-order: 3
+order: 2
 # Flip to true once the write-up below is finished and the section is live.
 published: false
 ---

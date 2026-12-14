@@ -51,34 +51,42 @@ Same shape for every post: resolve the frontmatter TODOs (`description`, real
 
 ---
 
-## 2. Coursework (15 course write-ups — can go live one at a time)
+## 2. Coursework (23 course write-ups — can go live one at a time)
 
 Each course has `published: false`; a finished course can be flipped to `true`
-individually once the section is re-enabled — no need to finish all 15 first.
+individually once the section is re-enabled — no need to finish all 23 first.
 Suggested order: start with courses that back up flagship projects.
 
-For **every** course, the same four frontmatter TODOs plus three body sections:
-`description` (one sentence), `courseCode` (e.g. ECE XXX), `term`, verify `tags`
-— then write *What the Course Covered / What I Learned / Projects I Built*.
+`courseCode` and `term` are already filled in from the transcript (Dec 2026).
+For **every** course: write the one-sentence `description`, verify `tags`, then
+write *What the Course Covered / What I Learned / Projects I Built*.
 
 **Computer Engineering** (`src/content/courses/…`)
-- [ ] Digital Systems Design — also uncomment `projects:` → `gaussian-blur-fpga`
-- [ ] Computer Organization — also uncomment `projects:` → `tinyrv1-processor`
-- [ ] Embedded Systems Design
-- [ ] Electric Circuit Analysis I
-- [ ] Elements of Robotics
-- [ ] Signals and Systems
-- [ ] Network Performance Analysis
+- [ ] Electric Circuit Analysis I (ECE 205)
+- [ ] Digital Systems Design (ECE 287) — also uncomment `projects:` → `gaussian-blur-fpga`
+- [ ] Computer Organization (ECE 289) — also uncomment `projects:` → `tinyrv1-processor`
+- [ ] Electronics (ECE 304)
+- [ ] Signals and Systems (ECE 306)
+- [ ] Elements of Robotics (ECE 314)
+- [ ] Intro to Probability, Statistics & Random Processes (ECE 345)
+- [ ] Smartphone Technologies (ECE 388) — description should say it was really a communication-systems course
+- [ ] Network Performance Analysis (ECE 461)
+- [ ] Embedded Systems Design (ECE 484)
+- [ ] Senior Design Project (ECE 448/449) — already linked to `radar-gaussian-splatting`; `listOnSkills: false` keeps it off the skills-page list
 
 **Computer Science**
-- [ ] Data Abstractions & Structures
-- [ ] Algorithms I
-- [ ] Object-Oriented Programming
-- [ ] Systems I & II
-- [ ] Database Systems
-- [ ] Comparative Programming Languages
-- [ ] Deep Learning
-- [ ] Image Processing
+- [ ] Intro to Software Engineering (CSE 201)
+- [ ] Object-Oriented Programming (CSE 271)
+- [ ] Data Abstractions & Structures (CSE 274)
+- [ ] Systems I (CSE 278)
+- [ ] Algorithms I (CSE 374)
+- [ ] Systems II (CSE 381) — verify tags
+- [ ] Web Application Programming (CSE 383)
+- [ ] Database Systems (CSE 385)
+- [ ] Deep Learning (CSE 433)
+- [ ] High Performance Computing (CSE 443)
+- [ ] Comparative Programming Languages (CSE 465)
+- [ ] Image Processing (CSE 488)
 
 ---
 

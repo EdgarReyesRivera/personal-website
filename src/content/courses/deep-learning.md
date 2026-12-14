@@ -2,16 +2,14 @@
 title: 'Deep Learning'
 # TODO: Replace with a one-sentence summary in your own words (shown on cards and used for SEO).
 description: 'TODO: What this course was about, in one sentence.'
-# TODO: Set the real course code.
-# courseCode: 'CSE XXX'
+courseCode: 'CSE 433'
 department: 'Computer Science'
-# TODO: Set the term you took it.
-# term: 'Fall 20XX'
+term: 'Spring 2026'
 # TODO: Adjust to the tools/languages the course actually used.
 tags: ['Python', 'PyTorch', 'Deep Learning']
 # TODO: Uncomment with related project ids if any portfolio project ties to this course.
 # projects: []
-order: 7
+order: 9
 # Flip to true once the write-up below is finished and the section is live.
 published: false
 ---

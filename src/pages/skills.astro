@@ -17,11 +17,17 @@ const skillCategories: { title: string; skills: Skill[] }[] = [
       { name: "C", level: "Proficient", tags: ["C"] },
       { name: "SystemVerilog", level: "Intermediate", tags: ["SystemVerilog"] },
       { name: "Verilog", level: "Intermediate", tags: ["Verilog"] },
-      { name: "Python", level: "Intermediate", tags: ["Python"] },
-      { name: "JavaScript", level: "Intermediate", tags: ["JavaScript", "TypeScript"] },
+      { name: "Python", level: "Proficient", tags: ["Python"] },
+      { name: "JavaScript", level: "Intermediate", tags: ["JavaScript"] },
+      { name: "TypeScript", level: "Intermediate", tags: ["TypeScript"] },
       { name: "Java", level: "Proficient", tags: ["Java"] },
-      { name: "C#", level: "Intermediate", tags: ["C#"] },
-      { name: "CUDA", level: "Learning", tags: ["CUDA"] },
+      { name: "C#", level: "Proficient", tags: ["C#"] },
+      { name: "CUDA", level: "Intermediate", tags: ["CUDA"] },
+      { name: "Rust", tags: ["Rust"] },
+      { name: "Go", tags: ["Go"] },
+      { name: "OCaml", tags: ["OCaml"] },
+      { name: "PHP", tags: ["PHP"] },
+      { name: "HTML/CSS", tags: ["HTML/CSS", "HTML", "CSS"] },
       { name: "RISC-V Assembly", tags: ["RISC-V"] },
       { name: "MIPS Assembly" },
       { name: "SQL", tags: ["SQL", "SQLite"] },
@@ -38,6 +44,11 @@ const skillCategories: { title: string; skills: Skill[] }[] = [
       { name: "Hardware/Software Co-Design", tags: ["Hardware Accelerator", "Zynq"] },
       { name: "Memory-Mapped I/O", tags: ["AXI4", "Zynq"] },
       { name: "Serial Protocols (I2C, SPI, UART)", tags: ["I2C", "SPI", "UART"] },
+      { name: "ARM SoC (Zynq)", tags: ["Zynq", "ARM"] },
+      {
+        name: "Circuit Prototyping & Lab Instruments (LTspice, oscilloscope, multimeter, breadboarding)",
+        tags: ["LTspice", "Circuit Prototyping"],
+      },
     ],
   },
   {
@@ -47,8 +58,14 @@ const skillCategories: { title: string; skills: Skill[] }[] = [
       { name: "HPC & Slurm Job Scheduling", tags: ["HPC", "Slurm"] },
       { name: "GPU Computing (CUDA Toolchains)", tags: ["GPU Computing"] },
       { name: "Multi-threading", tags: ["Multi-threading", "SIMD"] },
+      { name: "OpenMP", tags: ["OpenMP"] },
+      { name: "MPI (Boost.MPI)", tags: ["MPI"] },
+      { name: "Bash", tags: ["Bash"] },
+      { name: "Networking (TCP/IP, UDP)", tags: ["Networking", "TCP/IP", "UDP"] },
       { name: "Virtualization (Proxmox)", tags: ["Proxmox", "Virtualization"] },
       { name: "Docker & Containerization", tags: ["Docker"] },
+      { name: "Self-Hosting (TrueNAS, Tailscale)", tags: ["TrueNAS", "Tailscale", "Self-Hosting"] },
+      { name: "Redis", tags: ["Redis"] },
       { name: "Git & GitHub" },
     ],
   },
@@ -71,18 +88,34 @@ const skillCategories: { title: string; skills: Skill[] }[] = [
       { name: "Firebase (Auth, Firestore)", tags: ["Firebase"] },
       { name: "Astro", tags: ["Astro"] },
       { name: "Tailwind CSS", tags: ["Tailwind CSS"] },
+      { name: ".NET + NHibernate", tags: [".NET", "NHibernate"] },
+      { name: "Vue.js + PrimeVue", tags: ["Vue.js", "PrimeVue"] },
+      { name: "Microsoft SQL Server", tags: ["SQL Server"] },
+      { name: "MySQL / MariaDB", tags: ["MySQL", "MariaDB"] },
       { name: "Arduino", tags: ["Arduino"] },
-      { name: "Matlab", tags: ["Matlab"] },
+      { name: "MATLAB", tags: ["MATLAB"] },
+      { name: "ModelSim", tags: ["ModelSim"] },
+      { name: "Salesforce", tags: ["Salesforce"] },
+      // No tags on purpose: self-chosen for nearly all Fall 2026 reports and
+      // homework rather than required by any one course.
+      { name: "LaTeX" },
       { name: "Agile Methodologies" },
       { name: "JIRA / Bitbucket / Confluence" },
       { name: "Visual Studio / VSCode" },
     ],
   },
   {
+    title: "Industrial Automation",
+    skills: [
+      { name: "Studio 5000 (Ladder Logic)", tags: ["Studio 5000"] },
+      { name: "FactoryTalk View HMI", tags: ["FactoryTalk View"] },
+    ],
+  },
+  {
     title: "Certifications",
     skills: [
       {
-        name: "Ohio Southwest Alliance on Semiconductors and Integrated Scalable Manufacturing (O.A.S.I.S)",
+        name: "OASiS Rapid Certification in Semiconductor Manufacturing (University of Cincinnati)",
       },
     ],
   },
@@ -148,7 +181,9 @@ const departments = ["Computer Engineering", "Computer Science"] as const;
 const courseworkByDepartment = departments.map((department) => ({
   department,
   courses: courses
-    .filter((c) => c.data.department === department)
+    // listOnSkills: false keeps generically named courses (Senior Design) out
+    // of this list; they still get pages and skill-dropdown links.
+    .filter((c) => c.data.department === department && c.data.listOnSkills)
     .sort(
       (a, b) =>
         (a.data.order ?? Number.MAX_SAFE_INTEGER) -

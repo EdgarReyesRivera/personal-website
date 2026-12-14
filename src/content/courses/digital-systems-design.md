@@ -2,16 +2,14 @@
 title: 'Digital Systems Design'
 # TODO: Replace with a one-sentence summary in your own words (shown on cards and used for SEO).
 description: 'TODO: What this course was about, in one sentence.'
-# TODO: Set the real course code.
-# courseCode: 'ECE XXX'
+courseCode: 'ECE 287'
 department: 'Computer Engineering'
-# TODO: Set the term you took it.
-# term: 'Fall 20XX'
+term: 'Fall 2024'
 # TODO: Adjust to the tools/languages the course actually used.
 tags: ['SystemVerilog', 'Verilog', 'FPGA', 'Quartus', 'Digital Circuit Design']
 # TODO: Uncomment if the Gaussian blur project came from this course (project file names from src/content/projects/).
 # projects: ['gaussian-blur-fpga']
-order: 1
+order: 2
 # Flip to true once the write-up below is finished and the section is live.
 published: false
 ---

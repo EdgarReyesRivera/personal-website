@@ -2,15 +2,13 @@
 title: 'Image Processing'
 # TODO: Replace with a one-sentence summary in your own words (shown on cards and used for SEO).
 description: 'TODO: What this course was about, in one sentence.'
-# TODO: Set the real course code.
-# courseCode: 'CSE XXX'
+courseCode: 'CSE 488'
 department: 'Computer Science'
-# TODO: Set the term you took it.
-# term: 'Fall 20XX'
+term: 'Spring 2026'
 # TODO: Adjust to the tools/languages the course actually used.
 tags: ['Python', 'Image Processing']
 # projects: []
-order: 8
+order: 12
 # Flip to true once the write-up below is finished and the section is live.
 published: false
 ---

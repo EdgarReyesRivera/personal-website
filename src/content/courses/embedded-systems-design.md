@@ -2,15 +2,13 @@
 title: 'Embedded Systems Design'
 # TODO: Replace with a one-sentence summary in your own words (shown on cards and used for SEO).
 description: 'TODO: What this course was about, in one sentence.'
-# TODO: Set the real course code.
-# courseCode: 'ECE XXX'
+courseCode: 'ECE 484'
 department: 'Computer Engineering'
-# TODO: Set the term you took it.
-# term: 'Fall 20XX'
+term: 'Spring 2025'
 # TODO: Adjust to the tools/languages the course actually used.
 tags: ['C', 'I2C', 'SPI', 'UART']
 # projects: []
-order: 3
+order: 10
 # Flip to true once the write-up below is finished and the section is live.
 published: false
 ---
